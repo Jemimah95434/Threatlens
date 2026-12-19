@@ -1,0 +1,7 @@
+{
+  "mapreduce_seconds": 224.218,
+  "aggregation_seconds": 6.899,
+  "results_identical": true,
+  "ips": 25971,
+  "note": "MapReduce is deprecated since MongoDB 5.0; $group is the recommended replacement."
+}

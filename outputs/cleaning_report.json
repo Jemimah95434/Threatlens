@@ -1,0 +1,8 @@
+{
+  "raw_total": 972953,
+  "unparsable_dropped": 0,
+  "duplicates_dropped": 2545,
+  "clean_total": 970408,
+  "bot_requests": 56829,
+  "bot_share_pct": 5.86
+}

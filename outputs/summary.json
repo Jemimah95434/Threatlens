@@ -1,0 +1,103 @@
+{
+  "status": {
+    "200": 923614,
+    "301": 9391,
+    "302": 18125,
+    "304": 5829,
+    "400": 23,
+    "401": 3,
+    "403": 529,
+    "404": 7670,
+    "408": 14,
+    "499": 5005,
+    "500": 157,
+    "502": 40,
+    "504": 8
+  },
+  "top_failing_paths": [
+    [
+      "/amp_preconnect_polyfill_404_or_other_error_expected._Do_not_worry_about_it",
+      1909
+    ],
+    [
+      "/apple-touch-icon-precomposed.png",
+      1401
+    ],
+    [
+      "/apple-touch-icon.png",
+      1355
+    ],
+    [
+      "/apple-touch-icon-120x120-precomposed.png",
+      1097
+    ],
+    [
+      "/apple-touch-icon-120x120.png",
+      1096
+    ],
+    [
+      "/site/searchAutoComplete",
+      977
+    ],
+    [
+      "/",
+      184
+    ],
+    [
+      "/static/bundle-bundle_site_head.css",
+      121
+    ],
+    [
+      "/settings/logo",
+      105
+    ],
+    [
+      "/rapidGrails/jsonList",
+      87
+    ],
+    [
+      "/filter",
+      79
+    ],
+    [
+      "/apple-touch-icon-152x152-precomposed.png",
+      75
+    ],
+    [
+      "/apple-touch-icon-152x152.png",
+      73
+    ],
+    [
+      "/static/bundle-bundle_admin_head.min.css",
+      73
+    ],
+    [
+      "/favicon.ico",
+      61
+    ],
+    [
+      "/static/images/third-party/footer.png",
+      58
+    ],
+    [
+      "/m/alexaGooleAnalitic",
+      55
+    ],
+    [
+      "/amp-helper-frame.html",
+      53
+    ],
+    [
+      "/m",
+      52
+    ],
+    [
+      "/m/filter/p56",
+      31
+    ]
+  ],
+  "bots": {
+    "false": 913579,
+    "true": 56829
+  }
+}
