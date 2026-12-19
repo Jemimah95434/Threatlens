@@ -1,4 +1,4 @@
-# ThreatLens: Web-Log Threat Scoring with MongoDB MapReduce
+# THREATLENS : SCORING SUSPICIOUS IP BEHAVIOUR IN WEB SERVER LOGS
 
 Big-data course project. Pipeline: Kaggle web-server logs -> MongoDB -> cleaning -> MapReduce
 -> behaviour types + fading ("decay") weights -> fair evaluation -> charts + dashboard.
